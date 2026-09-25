@@ -1,0 +1,35 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="tfsaplingdimlock"
+version="1.0.0"
+displayName="Twilight Sapling Lock"
+authors="milkycloud-dev"
+logoFile="tfsaplingdimlock_icon.png"
+displayURL="https://github.com/milkycloud-dev/twilight-sapling-lock"
+description='''
+Blocks all Twilight Forest sapling/tree growth outside the Twilight Forest dimension (Overworld, Nether, End, etc.).
+'''
+
+[[dependencies.tfsaplingdimlock]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.tfsaplingdimlock]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.21.2)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.tfsaplingdimlock]]
+modId="twilightforest"
+type="required"
+versionRange="[0,)"
+ordering="NONE"
+side="BOTH"
