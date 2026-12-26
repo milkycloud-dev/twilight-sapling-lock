@@ -1,3 +1,5 @@
+> **Source-Available Portfolio (All Rights Reserved)** — Source code is publicly visible solely for technical portfolio review and authorship verification (milkydev.xyz / Inflexus.world). Copying, compiling for deployment, running on third-party servers, redistribution, and AI/LLM-assisted adaptation are prohibited. [Full terms](https://inflexus.world/abuse).
+
 <p align="center"><img src="assets/icon.png" width="128" height="128" alt="Twilight Sapling Lock icon"></p>
 
 <h1 align="center">Twilight Sapling Lock</h1>
@@ -6,7 +8,6 @@
 
 <p align="center">
   <a href="https://github.com/milkycloud-dev/twilight-sapling-lock/actions/workflows/build.yml"><img src="https://github.com/milkycloud-dev/twilight-sapling-lock/actions/workflows/build.yml/badge.svg" alt="Build"></a>
-  <a href="https://github.com/milkycloud-dev/twilight-sapling-lock/releases/latest"><img src="https://img.shields.io/github/v/release/milkycloud-dev/twilight-sapling-lock" alt="Release"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-proprietary-lightgrey" alt="License: proprietary"></a>
 </p>
 
@@ -35,16 +36,6 @@ A sapling is any `twilightforest:` block whose id contains `sapling`, or any `Sa
 - The Twilight Forest for 1.21.1
 - Java 21
 
-### Installation
-
-Download `twilight-sapling-lock-<version>.jar` from [Releases](https://github.com/milkycloud-dev/twilight-sapling-lock/releases) and put it into `mods/` on the server. The mod is declared for both sides, so a client in single player can use it too. On start the log shows `TFSaplingDimLock loaded`.
-
-There is no configuration.
-
-### Releases
-
-Every tag `v*` is built by GitHub Actions from this source and published in [Releases](../../releases). The build log of each release is public, so every jar can be traced to its commit.
-
 ### Source history
 
 The original source of 1.0.0 was lost. The code here is reconstructed from the release jar and compared with it method by method, including string constants. The logic is unchanged; the jar now has a mod icon.
@@ -57,7 +48,8 @@ The original source of 1.0.0 was lost. The code here is reconstructed from the r
 
 ### License
 
-Proprietary, all rights reserved. Official release binaries may be run unmodified on servers you operate. Copying, modifying or redistributing the code or the binaries requires written permission. Full terms: [LICENSE](LICENSE).
+View only. See [LICENSE](LICENSE) and [upstream notices](NOTICE-PATCHES.md).
+
 
 <a id="русский"></a>
 
@@ -82,16 +74,6 @@ Proprietary, all rights reserved. Official release binaries may be run unmodifie
 - The Twilight Forest для 1.21.1
 - Java 21
 
-### Установка
-
-Скачать `twilight-sapling-lock-<версия>.jar` из [Releases](https://github.com/milkycloud-dev/twilight-sapling-lock/releases) и положить в `mods/` на сервере. Мод объявлен для обеих сторон, так что в одиночной игре он тоже работает. При запуске в логе появится `TFSaplingDimLock loaded`.
-
-Настроек нет.
-
-### Релизы
-
-Каждый тег `v*` собирается из этих исходников в GitHub Actions и публикуется в [Releases](../../releases). Лог сборки каждого релиза открыт, так что любой jar можно сверить с его коммитом.
-
 ### История исходников
 
 Исходники версии 1.0.0 были утеряны. Код здесь восстановлен по jar релиза и сверен с ним по каждому методу, включая строковые константы. Логика не изменилась; у jar появилась иконка мода.
@@ -104,4 +86,4 @@ Proprietary, all rights reserved. Official release binaries may be run unmodifie
 
 ### Лицензия
 
-Проприетарная, все права защищены. Официальные сборки из релизов можно запускать без изменений на своих серверах. Копировать, изменять и распространять код или сборки можно только с письменного разрешения. Полный текст: [LICENSE](LICENSE).
+Только для ознакомления. См. [условия](LICENSE) и [права авторов исходных компонентов](NOTICE-PATCHES.md).

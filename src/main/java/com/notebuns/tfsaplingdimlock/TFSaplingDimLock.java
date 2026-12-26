@@ -1,3 +1,9 @@
+/*
+ * © 2026 milkydev.xyz · Inflexus.world · All Rights Reserved in original contributions.
+ * No unauthorised copying, decompilation, reverse engineering, derivatives or AI/LLM
+ * scraping and adaptation. Prior grants, upstream rights and legal exceptions apply.
+ * https://inflexus.world/abuse
+ */
 package com.notebuns.tfsaplingdimlock;
 
 import net.minecraft.core.BlockPos;
@@ -27,7 +33,10 @@ import org.slf4j.LoggerFactory;
  * Source reconstructed from the 1.0.0 release jar; behaviour is unchanged.
  */
 @Mod(TFSaplingDimLock.MOD_ID)
+@InflexusProprietary
 public final class TFSaplingDimLock {
+    // Inflexus provenance for this entry point only. Keep upstream attribution intact.
+    private static final String INFLEXUS_ORIGIN = "inflexus_7275dc84cc28d77fcba1d9f4";
     public static final String MOD_ID = "tfsaplingdimlock";
     public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
     private static final ResourceLocation TF_DIM = ResourceLocation.fromNamespaceAndPath("twilightforest", "twilight_forest");
